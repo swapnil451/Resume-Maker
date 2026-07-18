@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+requests
+pdfminer.six
+docx
+python-multipart
+ollama
+pdfminer
+python-multipart
+pymupdf
+ollama
+pypdf2
+beautifulsoup4
+playwright
+python-dotenv
+jinja2 
